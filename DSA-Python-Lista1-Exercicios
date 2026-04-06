@@ -1,0 +1,261 @@
+# LISTA DE EXERCÍCIOS PYTHON (COM ENUNCIADOS)
+
+# ===============================
+# Exercício 1
+# Enunciado: Solicite o nome do usuário e exiba uma mensagem de boas-vindas.
+# ===============================
+nome = input("Qual é o seu nome? ")
+print(f"Olá {nome}")
+
+
+# ===============================
+# Exercício 2
+# Enunciado: Realize operações matemáticas básicas entre dois números.
+# ===============================
+numero1 = 2
+numero2 = 2
+
+soma = numero1 + numero2
+subtracao = numero1 - numero2
+mult = numero1 * numero2
+divi = numero1 / numero2
+
+print(f"A soma é: {soma}")
+print(f"A subtração é: {subtracao}")
+print(f"A multiplicação é: {mult}")
+print(f"A divisão é: {divi}")
+
+
+# ===============================
+# Exercício 4
+# Enunciado: Calcule o saldo final após uma retirada.
+# ===============================
+saldo = 500.50
+valor = 200.25
+saldo_final = saldo - valor
+
+print(f"O saldo final é de: {saldo_final}")
+
+
+# ===============================
+# Exercício 5
+# Enunciado: Verifique se uma pessoa pode dirigir.
+# ===============================
+tem_carteira_de_motorista = True
+
+if tem_carteira_de_motorista:
+    print("Pode dirigir")
+else:
+    print("Não pode dirigir")
+
+
+# ===============================
+# Exercício 6
+# Enunciado: Compare duas idades.
+# ===============================
+idade_ana = 25
+idade_beto = 30
+
+resultado = idade_ana < idade_beto
+print(f"O resultado é: {resultado}")
+
+
+# ===============================
+# Exercício 7
+# Enunciado: Verifique se um número é par ou ímpar.
+# ===============================
+numero_inteiro = int(input("Digite o número: "))
+
+if numero_inteiro % 2 == 0:
+    print("O número é par")
+else:
+    print("O número é ímpar")
+
+
+# ===============================
+# Exercício 8
+# Enunciado: Verifique se a pessoa vai se molhar.
+# ===============================
+chovendo = True
+guarda_chuva = False
+
+vai_se_molhar = chovendo and not guarda_chuva
+print(vai_se_molhar)
+
+
+# ===============================
+# Exercício 9
+# Enunciado: Calcule uma potência.
+# ===============================
+resultado = 2 ** 10
+print(resultado)
+
+
+# ===============================
+# Exercício 10
+# Enunciado: Converta uma string para inteiro e incremente.
+# ===============================
+ano = int("2026")
+ano += 1
+
+print(ano)
+
+
+# ===============================
+# Exercício 11
+# Enunciado: Remova espaços extras de uma frase.
+# ===============================
+frase = " Python é uma linguagem poderosa e estou aprendendo com a DSA "
+nova_frase = frase.strip()
+
+print(nova_frase)
+
+
+# ===============================
+# Exercício 12
+# Enunciado: Converta a frase para letras maiúsculas.
+# ===============================
+nova_frase_maiuscula = nova_frase.upper()
+print(nova_frase_maiuscula)
+
+
+# ===============================
+# Exercício 13
+# Enunciado: Substitua uma palavra na frase.
+# ===============================
+frase_alterada = nova_frase.replace("poderosa", "incrível")
+print(frase_alterada)
+
+
+# ===============================
+# Exercício 14
+# Enunciado: Conte os caracteres da frase.
+# ===============================
+total_caracteres = len(frase_alterada)
+print(total_caracteres)
+
+
+# ===============================
+# Exercício 15
+# Enunciado: Extraia parte de uma string.
+# ===============================
+palavra = nova_frase[0:6]
+print(palavra)
+
+
+# ===============================
+# Exercício 16
+# Enunciado: Crie uma lista de compras.
+# ===============================
+compras = ["arroz", "feijão", "macarrão", "carne"]
+print(compras)
+
+
+# ===============================
+# Exercício 17
+# Enunciado: Adicione um item à lista.
+# ===============================
+compras.append("leite")
+print(compras)
+
+
+# ===============================
+# Exercício 18
+# Enunciado: Acesse um item da lista.
+# ===============================
+print(compras[1])
+
+
+# ===============================
+# Exercício 19
+# Enunciado: Remova um item da lista.
+# ===============================
+compras.remove("macarrão")
+print(compras)
+
+
+# ===============================
+# Exercício 20
+# Enunciado: Conte elementos de uma lista.
+# ===============================
+numeros = [1, 2, 3, 4, 5]
+tamanho = len(numeros)
+print(tamanho)
+
+
+# ===============================
+# Exercício 21
+# Enunciado: Crie uma tupla.
+# ===============================
+meses = ("Janeiro", "Fevereiro", "Março")
+
+
+# ===============================
+# Exercício 23
+# Enunciado: Acesse elemento da tupla.
+# ===============================
+print(meses[0])
+
+
+# ===============================
+# Exercício 24
+# Enunciado: Crie um dicionário.
+# ===============================
+filme = {
+    "titulo": "O Poderoso Chefão",
+    "ano": 1972,
+    "diretor": "Francis Ford Coppola"
+}
+
+
+# ===============================
+# Exercício 25
+# Enunciado: Acesse valor do dicionário.
+# ===============================
+print(filme["ano"])
+
+
+# ===============================
+# Exercício 26
+# Enunciado: Adicione item ao dicionário.
+# ===============================
+filme["gênero"] = "Drama"
+print(filme)
+
+
+# ===============================
+# Exercício 27
+# Enunciado: Atualize valor do dicionário.
+# ===============================
+filme["ano"] = 1973
+print(filme)
+
+
+# ===============================
+# Exercício 28
+# Enunciado: Remova duplicados usando set.
+# ===============================
+numeros = [1, 2, 2, 3, 4, 4, 5, 1]
+numeros_unicos = set(numeros)
+print(numeros_unicos)
+
+
+# ===============================
+# Exercício 29
+# Enunciado: Faça a interseção entre dois conjuntos.
+# ===============================
+set_a = {1, 2, 3, 4}
+set_b = {3, 4, 5, 6}
+intersecao = set_a & set_b
+print(intersecao)
+
+
+# ===============================
+# Exercício 30
+# Enunciado: Calcule o IMC.
+# ===============================
+altura = float(input("Qual é a sua altura? "))
+peso = float(input("Qual é o seu peso? "))
+
+IMC = peso / (altura * altura)
+print(f"Seu IMC é: {IMC:.2f}")
