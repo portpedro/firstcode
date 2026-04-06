@@ -259,3 +259,39 @@ peso = float(input("Qual é o seu peso? "))
 
 IMC = peso / (altura * altura)
 print(f"Seu IMC é: {IMC:.2f}")
+
+
+# ===============================
+# Bonuses
+# ===============================
+def lados_triangulo (a, b, c):
+    if a <= 0 or b <= 0 or c <= 0:
+        return "Inválido"
+
+    if a == b == c:
+        return "Equilátero"
+    elif a == b or a == c or b == c:
+        return "Isósceles"
+    else:
+        return "Escaleno"
+
+lado1 = int(input("\nDigite o primeiro lado: "))
+lado2 = int(input("\nDigite o segundo lado: "))
+lado3 = int(input("\nDigite o terceiro lado: "))
+
+resultado = lados_triangulo(lado1, lado2, lado3)
+print("Classificação:", resultado)
+
+
+# ===============================
+# Bonuses
+# ===============================
+def multiplicadores(numero):
+   for i in range(1,11):
+       resultado = numero * i
+       print(f"{numero} x {i} = {resultado}")
+    
+       
+escolha = int(input("\nEscolha o número para a sua tabuada: "))
+print(f"A tabuada de {escolha} é:\n")
+multiplicadores(escolha)
